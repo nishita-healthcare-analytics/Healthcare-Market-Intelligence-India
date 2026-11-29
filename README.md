@@ -110,7 +110,7 @@ Healthcare-Market-Intelligence-India/
 
 ## 11. Project Report
 
-The detailed project report is available in the `report` folder in PDF and Word formats.
+The detailed project report is available in the `report` folder in PDF format.
 
 ## 12. Author
 
